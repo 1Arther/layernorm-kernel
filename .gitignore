@@ -1,0 +1,9 @@
+layernorm_bench
+*.o
+*.out
+*.exe
+*.log
+build/
+.vscode/
+.idea/
+.DS_Store
